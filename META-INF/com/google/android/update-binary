@@ -551,7 +551,26 @@ if [ -f version ]; then
   ui_printfile version;
   ui_print " ";
 fi;
-ui_print " " "AnyKernel3 by osm0sis @ xda-developers" " ";
+ui_print " ";
+ui_print "|-----xxxxx--------------------------xxxxx-----|";
+ui_print "                                                ";
+ui_print "    __      __  _______   _______    __     __   _______   __           ";
+ui_print "   |  |   /  / |   ____| |   __  \  |  \   |  | |   ____| |  |          ";
+ui_print "   |  |  /  /  |  |      |  |__|  | |   \  |  | |  |      |  |          ";
+ui_print "   |  |_/  /   |  |____  |  _____/  |    \ |  | |  |____  |  |          ";
+ui_print "   |   _  |    |   ____| |     \    |  |\  |  | |   ____| |  |          ";
+ui_print "   |  | \  \   |  |      |  |\  \   |  | \    | |  |      |  |          ";
+ui_print "   |  |  \  \  |  |____  |  | \  \  |  |  \   | |  |____  |  |_____     ";
+ui_print "   |__|   \__\ |_______| |__|  \__\ |__|   \__| |_______| |________|    ";
+ui_print "                                                                        ";
+ui_print "                                                                        ";
+ui_print "|                                                                      |";
+ui_print "|                                                             	 |";
+ui_print "|                    							 |";
+ui_print "|                      				       	         |";
+ui_print "|                              					 |";
+ui_print "|                               				         |";
+ui_print " ";
 grep -oE 'AK_BASE.*' META-INF/com/google/android/updater-script >&2;
 ui_print " ";
 
